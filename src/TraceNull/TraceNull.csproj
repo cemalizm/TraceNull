@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TraceNull</PackageId>
+    <Version>1.0.0-beta</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Authors>TraceNull Contributors</Authors>
+    <Company>TraceNull</Company>
+    <Product>TraceNull</Product>
+    <Description>Trace your execution. Nullify your carbon footprint. Ultra-lightweight green software profiling for .NET 10. Estimates CPU energy consumption and carbon emissions (gCO₂) for any code block with a single line of code.</Description>
+    <Summary>Zero-config green software profiler for .NET 10.</Summary>
+    <PackageTags>green-software;carbon-footprint;profiling;sustainability;eco;performance;dotnet</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/tracenull/tracenull</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://tracenull.dev</PackageProjectUrl>
+    <Copyright>Copyright © 2026 TraceNull Contributors</Copyright>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Schema\tracenull-schema.json" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

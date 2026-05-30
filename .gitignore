@@ -1,0 +1,33 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+nuget.config
+
+## Output artifacts
+tracenull.json
+*.json.bak
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Rider
+.idea/
+
+## Coverage
+coverage/
+TestResults/
+*.coverage
+*.coveragexml
